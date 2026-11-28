@@ -1416,7 +1416,7 @@ const renderMessageText = (text) => {
     if (!part) return null;
     // ====
     // URL
-    // =========================
+    // ====
     const isUrl =
       /^https?:\/\//i.test(part) ||
       /^www\./i.test(part) ||
