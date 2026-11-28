@@ -1425,7 +1425,6 @@ const renderMessageText = (text) => {
     if (isUrl) {
       // Remove punctuation accidentally attached to URL
       const match = part.match(/^(.+?)([.,!?;:]?)$/);
-
       const url = match?.[1] || part;
       const punctuation = match?.[2] || "";
 
