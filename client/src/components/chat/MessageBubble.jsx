@@ -1414,7 +1414,6 @@ const renderMessageText = (text) => {
   const parts = text.split(regex);
   return parts.map((part, index) => {
     if (!part) return null;
-
     // =========================
     // URL
     // =========================
