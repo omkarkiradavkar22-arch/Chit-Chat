@@ -1340,7 +1340,6 @@ const handleEdit = async () => {
     setShowMenu(false);
     return;
   }
-
   try {
     const { data } = await api.put(
       `/messages/${message._id}`,
