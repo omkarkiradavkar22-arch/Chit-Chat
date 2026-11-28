@@ -1412,7 +1412,6 @@ const renderMessageText = (text) => {
     /(https?:\/\/[^\s]+|www\.[^\s]+|(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(?:\/[^\s]*)?|\+?\d[\d\s-]{8,}\d)/gi;
 
   const parts = text.split(regex);
-
   return parts.map((part, index) => {
     if (!part) return null;
 
