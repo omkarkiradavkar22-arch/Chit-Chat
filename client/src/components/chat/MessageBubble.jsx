@@ -1213,7 +1213,6 @@ useEffect(() => {
     "pointerdown",
     handleOutsideEdit
   );
-
   return () => {
     document.removeEventListener(
       "pointerdown",
