@@ -1319,7 +1319,6 @@ const handleCreateTask = async () => {
     console.log("Created task:", data);
   } catch (error) {
     console.error("Create task error:", error);
-
     toast.error(
       error.response?.data?.message ||
         "Failed to create task"
