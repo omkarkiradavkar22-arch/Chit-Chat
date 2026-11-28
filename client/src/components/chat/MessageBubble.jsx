@@ -1427,7 +1427,6 @@ const renderMessageText = (text) => {
       const match = part.match(/^(.+?)([.,!?;:]?)$/);
       const url = match?.[1] || part;
       const punctuation = match?.[2] || "";
-
       const href = /^https?:\/\//i.test(url)
         ? url
         : `https://${url}`;
