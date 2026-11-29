@@ -1428,7 +1428,6 @@ const renderMessageText = (text) => {
       const href = /^https?:\/\//i.test(url)
         ? url
         : `https://${url}`;
-
       return (
         <span key={index}>
           <a
