@@ -1459,7 +1459,6 @@ const renderMessageText = (text) => {
     const isPhone = /^\+?\d[\d\s-]{8,}\d$/.test(part);
     if (isPhone) {
       const phone = part.replace(/[^\d+]/g, "");
-
       return (
         <a
           key={index}
