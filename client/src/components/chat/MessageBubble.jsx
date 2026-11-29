@@ -1439,12 +1439,12 @@ const renderMessageText = (text) => {
                 ? "text-white hover:text-blue-100"
                 : "text-blue-600 hover:text-blue-800"
             }`}
-onPointerDown={(e) => {
-  e.stopPropagation();
-}}
-onClick={(e) => {
-  e.stopPropagation();
-}}
+                onPointerDown={(e) => {
+                  e.stopPropagation();
+                }}
+                onClick={(e) => {
+                  e.stopPropagation();
+                }}
           >
             {url}
           </a>
