@@ -1455,7 +1455,7 @@ const renderMessageText = (text) => {
 
     // ==============
     // PHONE NUMBER
-    // =========================
+    // ==============
     const isPhone = /^\+?\d[\d\s-]{8,}\d$/.test(part);
 
     if (isPhone) {
