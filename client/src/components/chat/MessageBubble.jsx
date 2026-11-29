@@ -1420,7 +1420,6 @@ const renderMessageText = (text) => {
       /^https?:\/\//i.test(part) ||
       /^www\./i.test(part) ||
       /^[a-zA-Z0-9-]+\.[a-zA-Z]{2,}/i.test(part);
-
     if (isUrl) {
       // Remove punctuation accidentally attached to URL
       const match = part.match(/^(.+?)([.,!?;:]?)$/);
