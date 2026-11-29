@@ -1474,7 +1474,6 @@ const renderMessageText = (text) => {
         </a>
       );
     }
-
     return <span key={index}>{part}</span>;
   });
 };
