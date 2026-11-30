@@ -1511,7 +1511,6 @@ useEffect(() => {
       menuButtonRef.current?.contains(event.target);
     const clickedMenu =
       menuRef.current?.contains(event.target);
-
     if (!clickedButton && !clickedMenu) {
       setShowMenu(false);
     }
