@@ -1492,7 +1492,6 @@ const renderHighlightedText = () => {
   return parts.map((part, index) => {
     const isMatch =
       part.toLowerCase() === query.toLowerCase();
-
     return isMatch ? (
       <mark
         key={index}
