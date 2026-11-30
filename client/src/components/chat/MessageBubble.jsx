@@ -1480,7 +1480,6 @@ const renderMessageText = (text) => {
 
 const renderHighlightedText = () => {
   if (!message.text) return null;
-
   if (!searchQuery?.trim()) {
     return message.text;
   }
