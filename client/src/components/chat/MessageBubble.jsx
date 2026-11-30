@@ -1527,7 +1527,6 @@ useEffect(() => {
 
 const handleTouchStart = (e) => {
   const x = e.touches[0].clientX;
-
   touchStartXRef.current = x;
   touchCurrentXRef.current = x;
   longPressTriggeredRef.current = false;
