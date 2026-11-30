@@ -1485,7 +1485,6 @@ const renderHighlightedText = () => {
   }
 
   const query = searchQuery.trim();
-
   const parts = message.text.split(
     new RegExp(`(${query})`, "gi")
   );
