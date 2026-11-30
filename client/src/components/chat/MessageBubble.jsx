@@ -1509,7 +1509,6 @@ useEffect(() => {
   const handleOutsideClick = (event) => {
     const clickedButton =
       menuButtonRef.current?.contains(event.target);
-
     const clickedMenu =
       menuRef.current?.contains(event.target);
 
