@@ -1530,7 +1530,6 @@ const handleTouchStart = (e) => {
   touchStartXRef.current = x;
   touchCurrentXRef.current = x;
   longPressTriggeredRef.current = false;
-
   longPressTimerRef.current = setTimeout(() => {
   longPressTriggeredRef.current = true;
 
