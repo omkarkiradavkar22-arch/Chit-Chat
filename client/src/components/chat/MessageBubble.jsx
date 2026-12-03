@@ -1550,7 +1550,7 @@ const handleTouchMove = (e) => {
     x - touchStartXRef.current
   );
 
-  // User swipe करत असेल तर long press cancel
+  // if their is User swipe then long press is cancel
   if (movement > 10) {
     clearTimeout(longPressTimerRef.current);
   }
