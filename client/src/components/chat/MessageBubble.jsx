@@ -1545,7 +1545,6 @@ const handleTouchStart = (e) => {
 
 const handleTouchMove = (e) => {
   const x = e.touches[0].clientX;
-
   touchCurrentXRef.current = x;
 
   const movement = Math.abs(
