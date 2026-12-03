@@ -1564,7 +1564,6 @@ const handleTouchEnd = () => {
     longPressTriggeredRef.current = false;
     touchStartXRef.current = null;
     touchCurrentXRef.current = null;
-
     return;
   }
 
