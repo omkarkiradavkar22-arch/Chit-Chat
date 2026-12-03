@@ -1620,7 +1620,7 @@ const handleTouchEnd = () => {
 
     // ===================
     // MOBILE SWIPE START
-    // =========================
+    // ===================
     onPointerDown={(e) => {
       imageSwipeStartXRef.current = e.clientX;
       imageSwipeStartYRef.current = e.clientY;
