@@ -1562,7 +1562,6 @@ const handleTouchEnd = () => {
   // if Long press is working then don't run swipe-to-reply run
   if (longPressTriggeredRef.current) {
     longPressTriggeredRef.current = false;
-
     touchStartXRef.current = null;
     touchCurrentXRef.current = null;
 
