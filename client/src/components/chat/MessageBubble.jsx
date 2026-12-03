@@ -1618,7 +1618,7 @@ const handleTouchEnd = () => {
       touch-none
     "
 
-    // =========================
+    // ===================
     // MOBILE SWIPE START
     // =========================
     onPointerDown={(e) => {
