@@ -1559,7 +1559,7 @@ const handleTouchMove = (e) => {
 const handleTouchEnd = () => {
   clearTimeout(longPressTimerRef.current);
 
-  // Long press झाला असेल तर swipe-to-reply run करू नको
+  // if Long press is working then don't run swipe-to-reply run
   if (longPressTriggeredRef.current) {
     longPressTriggeredRef.current = false;
 
