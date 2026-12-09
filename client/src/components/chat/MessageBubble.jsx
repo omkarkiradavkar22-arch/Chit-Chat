@@ -1637,7 +1637,6 @@ const handleTouchEnd = () => {
     onPointerUp={(e) => {
       const startX = imageSwipeStartXRef.current;
       const startY = imageSwipeStartYRef.current;
-
       if (startX === null || startY === null) {
         return;
       }
