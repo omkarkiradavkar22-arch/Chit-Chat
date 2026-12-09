@@ -1515,7 +1515,6 @@ useEffect(() => {
       setShowMenu(false);
     }
   };
-
   document.addEventListener("mousedown", handleOutsideClick);
   document.addEventListener("touchstart", handleOutsideClick);
 
