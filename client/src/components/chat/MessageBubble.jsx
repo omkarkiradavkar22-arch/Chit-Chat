@@ -1679,7 +1679,6 @@ const handleTouchEnd = () => {
       imageSwipeStartXRef.current = null;
       imageSwipeStartYRef.current = null;
     }}
-
     onPointerCancel={() => {
       imageSwipeStartXRef.current = null;
       imageSwipeStartYRef.current = null;
