@@ -1691,7 +1691,6 @@ const handleTouchEnd = () => {
        =================== */}
     <button
       type="button"
-
       onPointerDown={(e) => {
         e.stopPropagation();
       }}
