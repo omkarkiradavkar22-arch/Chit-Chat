@@ -1676,7 +1676,6 @@ const handleTouchEnd = () => {
           );
         }
       }
-
       imageSwipeStartXRef.current = null;
       imageSwipeStartYRef.current = null;
     }}
