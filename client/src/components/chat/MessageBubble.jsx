@@ -1718,7 +1718,7 @@ const handleTouchEnd = () => {
       ✕
     </button>
 
-    {/* =========================
+    {/* ==============
         LEFT ARROW
         DESKTOP ONLY
     ========================= */}
