@@ -1712,7 +1712,6 @@ const handleTouchEnd = () => {
         text-white
         flex items-center justify-center
         text-xl
-
         transition
       "
     >
