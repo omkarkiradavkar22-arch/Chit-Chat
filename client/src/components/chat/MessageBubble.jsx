@@ -1701,7 +1701,6 @@ const handleTouchEnd = () => {
         e.stopPropagation();
         setFullImage(null);
       }}
-
       className="
         absolute
         top-5 right-5
