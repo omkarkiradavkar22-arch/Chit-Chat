@@ -1705,7 +1705,6 @@ const handleTouchEnd = () => {
         absolute
         top-5 right-5
         z-[10000]
-
         w-10 h-10
 
         rounded-full
