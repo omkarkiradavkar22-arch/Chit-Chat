@@ -1697,7 +1697,6 @@ const handleTouchEnd = () => {
       onPointerUp={(e) => {
         e.stopPropagation();
       }}
-
       onClick={(e) => {
         e.stopPropagation();
         setFullImage(null);
