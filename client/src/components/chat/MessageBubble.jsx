@@ -1709,7 +1709,6 @@ const handleTouchEnd = () => {
         rounded-full
         bg-white/10
         hover:bg-white/20
-
         text-white
         flex items-center justify-center
         text-xl
