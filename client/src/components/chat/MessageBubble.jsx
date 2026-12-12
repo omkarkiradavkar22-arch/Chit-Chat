@@ -1752,7 +1752,6 @@ const handleTouchEnd = () => {
           left-5
           top-1/2 -translate-y-1/2
           z-[10000]
-
           w-12 h-12
 
           rounded-full
