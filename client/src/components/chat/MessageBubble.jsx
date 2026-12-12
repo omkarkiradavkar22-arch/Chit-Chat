@@ -1741,7 +1741,6 @@ const handleTouchEnd = () => {
               imageAttachments.length
             ) % imageAttachments.length;
           setFullImageIndex(previousIndex);
-
           setFullImage(
             imageAttachments[previousIndex].url
           );
