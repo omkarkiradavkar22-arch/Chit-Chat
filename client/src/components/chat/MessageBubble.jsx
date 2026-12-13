@@ -1753,7 +1753,6 @@ const handleTouchEnd = () => {
           top-1/2 -translate-y-1/2
           z-[10000]
           w-12 h-12
-
           rounded-full
           bg-white/10
           hover:bg-white/20
