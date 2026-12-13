@@ -1760,7 +1760,6 @@ const handleTouchEnd = () => {
           items-center justify-center
           transition
         "
-
         aria-label="Previous image"
       >
         <FaChevronLeft size={22} />
