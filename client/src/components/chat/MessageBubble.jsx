@@ -1773,7 +1773,6 @@ const handleTouchEnd = () => {
       src={fullImage}
       alt="Full preview"
       draggable={false}
-
       onDragStart={(e) => {
         e.preventDefault();
       }}
