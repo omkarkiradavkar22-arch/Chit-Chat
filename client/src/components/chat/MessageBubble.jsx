@@ -1787,7 +1787,6 @@ const handleTouchEnd = () => {
       "
     />
 
-
     {/* =========================
         RIGHT ARROW
         DESKTOP ONLY
