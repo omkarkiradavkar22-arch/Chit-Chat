@@ -1758,7 +1758,6 @@ const handleTouchEnd = () => {
           hover:bg-white/20
           text-white
           items-center justify-center
-
           transition
         "
 
