@@ -1768,7 +1768,7 @@ const handleTouchEnd = () => {
 
     {/* =======
         IMAGE
-    ========================= */}
+       ======== */}
     <img
       src={fullImage}
       alt="Full preview"
