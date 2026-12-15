@@ -152,7 +152,7 @@ const loadTaskPending = async () => {
 >
   <FaTasks size={22} />
 
-  {taskPendingCount > 0 && (
+  {/* {taskPendingCount > 0 && (
     <span
       className="
         absolute
@@ -174,7 +174,7 @@ const loadTaskPending = async () => {
         ? "99+"
         : taskPendingCount}
     </span>
-  )}
+  )} */}
 </Link>
 
       <Link
