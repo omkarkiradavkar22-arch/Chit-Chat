@@ -1,6 +1,20 @@
 import api from "../../services/api";
 import { Link, useParams } from "react-router-dom";
-import {FaStar, FaTasks, FaImage, FaVideo, FaMicrophone, FaFileAlt, FaMapMarkerAlt, FaPhone, FaShareSquare, FaBan, FaTrash, FaCheck, FaCheckDouble, } from "react-icons/fa";
+import {
+  FaStar,
+  FaTasks,
+  FaImage,
+  FaVideo,
+  FaMicrophone,
+  FaFileAlt,
+  FaMapMarkerAlt,
+  FaPhone,
+  FaShareSquare,
+  FaBan,
+FaTrash,
+FaCheck,
+ FaCheckDouble,
+} from "react-icons/fa";
 import StarredMessages from "./StarredMessages";
 import { useState, useEffect, useRef } from "react";
 import Tasks from "./Tasks";
@@ -134,14 +148,14 @@ function ChatSidebar({
   const { user } = useAuth();
   const [showStarred, setShowStarred] = useState(false);
   const [showTasks, setShowTasks] = useState(false);
-  const [pendingTaskCount, setPendingTaskCount] = useState(0);
-  const [search, setSearch] = useState("");
+const [pendingTaskCount, setPendingTaskCount] = useState(0);
+const [search, setSearch] = useState("");
 
-  const [selectedChats, setSelectedChats] = useState([]);
-  const [isSelectionMode, setIsSelectionMode] = useState(false);
+const [selectedChats, setSelectedChats] = useState([]);
+const [isSelectionMode, setIsSelectionMode] = useState(false);
 
-  const longPressTimerRef = useRef(null);
-  const didLongPressRef = useRef(false);
+const longPressTimerRef = useRef(null);
+const didLongPressRef = useRef(false);
 
 
 const startChatSelection = (chatId) => {
@@ -302,240 +316,241 @@ useEffect(() => {
 ) : (
       <div className="p-4 border-b border-gray-200 dark:border-gray-700 flex items-center justify-between">
         <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
-          Messages
-        </h2>
+  Messages
+</h2>
 
-        <div className="px-4 py-3 border-gray-200 dark:border-gray-700">
-          <input
-            type="text"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            placeholder="Search chats..."
-            className="w-full px-4 py-2 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 outline-none focus:ring-2 focus:ring-blue-500"
-          />
-        </div>
+<div className="px-4 py-3 border-gray-200 dark:border-gray-700">
+  <input
+    type="text"
+    value={search}
+    onChange={(e) => setSearch(e.target.value)}
+    placeholder="Search chats..."
+    className="w-full px-4 py-2 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 outline-none focus:ring-2 focus:ring-blue-500"
+  />
+</div>
 
         {/* TASKS */}
-          <button
-          onClick={() => setShowTasks(true)}
-          title="Tasks"
-          className="relative w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center justify-center text-blue-600 dark:text-blue-400"
-        >
-          <FaTasks size={16} />
-        
-          {pendingTaskCount > 0 && (
-            <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-red-500 text-white text-[10px] font-bold flex items-center justify-center">
-              {pendingTaskCount > 99 ? "99+" : pendingTaskCount}
-            </span>
-          )}
-        </button>
+  <button
+  onClick={() => setShowTasks(true)}
+  title="Tasks"
+  className="relative w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-red-800 flex items-center justify-center text-blue-600 dark:text-blue-400"
+>
+  <FaTasks size={16} />
 
-        {/* STARRED */}
-        <button
-          onClick={() => setShowStarred(true)}
-          title="Starred Messages"
-          className="w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center justify-center text-yellow-500"
-        >
-          <FaStar size={16} />
-        </button>
-            </div>
-              )}
-              <StarredMessages
-                isOpen={showStarred}
-                onClose={() => setShowStarred(false)}
-              />
-              <Tasks
-                isOpen={showTasks}
-                onClose={() => setShowTasks(false)}
-                onPendingCountChange={setPendingTaskCount}
-              />
-        
-              {filteredChats.length === 0 ? (
-               <div className="p-5 text-gray-500 dark:text-gray-400">
-                {search ? "No chats found." : "No chats yet."}
-              </div>
-              ) : (
-                filteredChats.map((chat) => (
-                 <Link
-                  key={chat._id}
-                  to={`/chat/${chat._id}`}
-                
-                  // 💻 Desktop: right click = select
-                  onContextMenu={(e) => {
-                    e.preventDefault();
-                    startChatSelection(chat._id);
-                  }}
-        
-                  // 📱 Mobile: long press = select
-                onTouchStart={() => {
-                  handleChatTouchStart(chat._id);
-                }}
-                onTouchEnd={cancelChatLongPress}
-                onTouchMove={cancelChatLongPress}
-                onTouchCancel={cancelChatLongPress}
-              
-                // Normal click OR selection click
-                onClick={(e) => {
-                  // Long press नंतर generated click ignore
-                  if (didLongPressRef.current) {
-                    e.preventDefault();
-                    didLongPressRef.current = false;
-                    return;
-                  }
-              
-                  //if selection mode is on then don't open the chat
-                  if (isSelectionMode) {
-                    e.preventDefault();
-                    toggleChatSelection(chat._id);
-                  }
-                }}
-              
-                className={`
-                  relative
-                  flex items-center gap-3 p-4
-                  hover:bg-gray-100
-                  dark:hover:bg-gray-800
-                  transition
-                  ${
-                    selectedChats.includes(chat._id)
-                      ? "bg-blue-100 dark:bg-blue-900/30"
-                      : chatId === chat._id
-                      ? "bg-gray-100 dark:bg-gray-800"
-                      : ""
-                  }
-                `}
-              >
+  {/* {pendingTaskCount > 0 && (
+    <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-red-500 text-white text-[10px] font-bold flex items-center justify-center">
+      {pendingTaskCount > 99 ? "99+" : pendingTaskCount}
+    </span>
+  )} */}
+</button>
 
-              {isSelectionMode && (
-              <div
-                className={`
-                  w-6 h-6
-                  shrink-0
-                  rounded-full
-                  border-2
-                  flex items-center justify-center
-                  transition-all
-                  ${
-                    selectedChats.includes(chat._id)
-                      ? "bg-blue-600 border-blue-600 text-white"
-                      : "bg-white dark:bg-gray-800 border-gray-400 text-transparent"
-                  }
-                `}
-              >
-                ✓
-              </div>
-            )}
+  {/* STARRED */}
+  <button
+    onClick={() => setShowStarred(true)}
+    title="Starred Messages"
+    className="w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center justify-center text-yellow-500"
+  >
+    <FaStar size={16} />
+  </button>
+      </div>
+)}
+      <StarredMessages
+        isOpen={showStarred}
+        onClose={() => setShowStarred(false)}
+      />
+      <Tasks
+  isOpen={showTasks}
+  onClose={() => setShowTasks(false)}
+  onPendingCountChange={setPendingTaskCount}
+/>
+
+      {filteredChats.length === 0 ? (
+       <div className="p-5 text-gray-500 dark:text-gray-400">
+  {search ? "No chats found." : "No chats yet."}
+</div>
+      ) : (
+        filteredChats.map((chat) => (
+         <Link
+  key={chat._id}
+  to={`/chat/${chat._id}`}
+
+  // 💻 Desktop: right click = select
+  onContextMenu={(e) => {
+    e.preventDefault();
+    startChatSelection(chat._id);
+  }}
+
+  // 📱 Mobile: long press = select
+  onTouchStart={() => {
+    handleChatTouchStart(chat._id);
+  }}
+  onTouchEnd={cancelChatLongPress}
+  onTouchMove={cancelChatLongPress}
+  onTouchCancel={cancelChatLongPress}
+
+  // Normal click OR selection click
+  onClick={(e) => {
+    // Long press नंतर generated click ignore
+    if (didLongPressRef.current) {
+      e.preventDefault();
+      didLongPressRef.current = false;
+      return;
+    }
+
+    // Selection mode चालू असेल तर chat open करू नको
+    if (isSelectionMode) {
+      e.preventDefault();
+      toggleChatSelection(chat._id);
+    }
+  }}
+
+  className={`
+    relative
+    flex items-center gap-3 p-4
+    hover:bg-gray-100
+    dark:hover:bg-gray-800
+    transition
+    ${
+      selectedChats.includes(chat._id)
+        ? "bg-blue-100 dark:bg-blue-900/30"
+        : chatId === chat._id
+        ? "bg-gray-100 dark:bg-gray-800"
+        : ""
+    }
+  `}
+>
+
+  {isSelectionMode && (
+  <div
+    className={`
+      w-6 h-6
+      shrink-0
+      rounded-full
+      border-2
+      flex items-center justify-center
+      transition-all
+      ${
+        selectedChats.includes(chat._id)
+          ? "bg-blue-600 border-blue-600 text-white"
+          : "bg-white dark:bg-gray-800 border-gray-400 text-transparent"
+      }
+    `}
+  >
+    ✓
+  </div>
+)}
             <div className="relative">
 
             <img
               src={
-                chat.isBlocked &&
-                String(chat.blockedBy) !== String(user?._id)
-                  ? "/default-profile-picture.png"
-                  : chat.otherUser?.profilePic ||
-                    "/default-profile-picture.png"
-              }
+  chat.isBlocked &&
+  String(chat.blockedBy) !== String(user?._id)
+    ? "/default-profile-picture.png"
+    : chat.otherUser?.profilePic ||
+      "/default-profile-picture.png"
+}
               alt={chat.otherUser?.name}
               className="w-12 h-12 rounded-full object-cover"
               />
 
             {!chat.isBlocked &&
-            onlineUsers.includes(chat.otherUser?._id) && (
-              <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-white" />
-            )}
+  onlineUsers.includes(chat.otherUser?._id) && (
+    <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-white" />
+  )}
             </div>
 
            <div className="flex-1 min-w-0 overflow-hidden">
 
-              {/* Name + last message time */}
-              <div className="flex items-center justify-between gap-2">
-            
-                <h3 className="font-semibold truncate text-gray-900 dark:text-white">
-                  {chat.otherUser?.name}
-                </h3>
-            
-                {chat.lastMessage?.createdAt && (
-                  <span className="text-[11px] text-gray-400 dark:text-gray-500 shrink-0">
-                    {new Date(chat.lastMessage.createdAt).toLocaleTimeString([], {
-                      hour: "2-digit",
-                      minute: "2-digit",
-                    })}
-                  </span>
-                )}
-            
-              </div>
-            
-              {/* Last message + tick */}
-              <div className="flex items-center justify-between gap-2">
-            
-                <div className="text-sm text-gray-500 dark:text-gray-400 truncate min-w-0">
-                  {getLastMessagePreview(chat.lastMessage)}
-                </div>
-            
-                <div className="flex items-center gap-2 shrink-0">
-            
-                  {/* Tick only when last message was sent by me */}
-                  {chat.lastMessage &&
-                    String(
-                      typeof chat.lastMessage.sender === "object"
-                        ? chat.lastMessage.sender?._id
-                        : chat.lastMessage.sender
-                    ) === String(user?._id) && (
-                      <span className="text-xs">
-            
-                        {chat.lastMessage.seenBy?.some(
-                          (id) =>
-                            String(
-                              typeof id === "object"
-                                ? id?._id
-                                : id
-                            ) !== String(user?._id)
-                        ) ? (
-            
-                          <FaCheckDouble
-                            className="text-cyan-500"
-                            title="Seen"
-                          />
-            
-                        ) : onlineUsers.some(
-                            (id) =>
-                              String(id) ===
-                              String(chat.otherUser?._id)
-                          ) ? (
-            
-                          <FaCheckDouble
-                            className="text-gray-400 dark:text-gray-300"
-                            title="Delivered"
-                          />
-            
-                        ) : (
-            
-                          <FaCheck
-                            className="text-gray-400 dark:text-gray-300"
-                            title="Sent"
-                          />
-            
-                        )}
-            
-                      </span>
-                    )}
-            
-                  {/* Unread count */}
-                  {chat.unreadCount > 0 && (
-                    <div className="w-6 h-6 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center">
-                      {chat.unreadCount}
-                    </div>
-                  )}
-            
-                </div>
-            
-              </div>
-            
-            </div>
+  {/* Name + last message time */}
+  <div className="flex items-center justify-between gap-2">
+
+    <h3 className="font-semibold truncate text-gray-900 dark:text-white">
+      {chat.otherUser?.name}
+    </h3>
+
+    {chat.lastMessage?.createdAt && (
+      <span className="text-[11px] text-gray-400 dark:text-gray-500 shrink-0">
+        {new Date(chat.lastMessage.createdAt).toLocaleTimeString([], {
+          hour: "2-digit",
+          minute: "2-digit",
+        })}
+      </span>
+    )}
+
+  </div>
+
+  {/* Last message + tick */}
+  <div className="flex items-center justify-between gap-2">
+
+    <div className="text-sm text-gray-500 dark:text-gray-400 truncate min-w-0">
+      {getLastMessagePreview(chat.lastMessage)}
+    </div>
+
+    <div className="flex items-center gap-2 shrink-0">
+
+      {/* Tick only when last message was sent by me */}
+      {chat.lastMessage &&
+        String(
+          typeof chat.lastMessage.sender === "object"
+            ? chat.lastMessage.sender?._id
+            : chat.lastMessage.sender
+        ) === String(user?._id) && (
+          <span className="text-xs">
+
+            {chat.lastMessage.seenBy?.some(
+              (id) =>
+                String(
+                  typeof id === "object"
+                    ? id?._id
+                    : id
+                ) !== String(user?._id)
+            ) ? (
+
+              <FaCheckDouble
+                className="text-cyan-500"
+                title="Seen"
+              />
+
+            ) : onlineUsers.some(
+                (id) =>
+                  String(id) ===
+                  String(chat.otherUser?._id)
+              ) ? (
+
+              <FaCheckDouble
+                className="text-gray-400 dark:text-gray-300"
+                title="Delivered"
+              />
+
+            ) : (
+
+              <FaCheck
+                className="text-gray-400 dark:text-gray-300"
+                title="Sent"
+              />
+
+            )}
+
+          </span>
+        )}
+
+      {/* Unread count */}
+      {chat.unreadCount > 0 && (
+        <div className="w-6 h-6 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center">
+          {chat.unreadCount}
+        </div>
+      )}
+
+    </div>
+
+  </div>
+
+</div>
 
           </Link>
         ))
       )}
+
     </div>
   );
 }
