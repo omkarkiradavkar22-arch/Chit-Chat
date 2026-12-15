@@ -219,7 +219,7 @@ useEffect(() => {
   <div className="relative">
     <FaTasks />
 
-    {taskPendingCount > 0 && (
+    {/* {taskPendingCount > 0 && (
       <span
         className="
           absolute
@@ -241,7 +241,7 @@ useEffect(() => {
           ? "99+"
           : taskPendingCount}
       </span>
-    )}
+    )} */}
   </div>
 
   Tasks
