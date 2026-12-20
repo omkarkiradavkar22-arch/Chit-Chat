@@ -330,7 +330,7 @@ useEffect(() => {
 </div>
 
         {/* TASKS */}
-  {/* <button
+   <button
   onClick={() => setShowTasks(true)}
   title="Tasks"
   className="relative w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-red-800 flex items-center justify-center text-blue-600 dark:text-blue-400"
@@ -342,7 +342,7 @@ useEffect(() => {
       {pendingTaskCount > 99 ? "99+" : pendingTaskCount}
     </span>
   )} 
-</button> */}
+</button> 
 
   {/* STARRED */}
   <button
