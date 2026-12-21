@@ -333,7 +333,7 @@ useEffect(() => {
    <button
   onClick={() => setShowTasks(true)}
   title="Tasks"
-  className="relative w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-red-800 flex items-center justify-center text-blue-600 dark:text-blue-400"
+  className="relative w-9 h-9 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center justify-center text-blue-600 dark:text-blue-400"
 >
   <FaTasks size={16} />
 
