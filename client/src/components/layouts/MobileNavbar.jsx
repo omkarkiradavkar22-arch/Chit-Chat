@@ -178,37 +178,37 @@ const loadTaskPending = async () => {
 </Link>
 
       <Link
-  to="/notifications"
-  className={`relative ${
-    pathname === "/notifications"
-      ? activeClass
-      : inactiveClass
-  }`}
->
-  <FaBell size={22} />
-
-  {unreadCount > 0 && (
-    <span
-      className="
-        absolute
-        -top-2
-        -right-2
-        bg-red-500
-        text-white
-        text-[10px]
-        rounded-full
-        min-w-5
-        h-5
-        flex
-        items-center
-        justify-center
-        px-1
-      "
-    >
-      {unreadCount}
-    </span>
-  )}
-</Link>
+        to="/notifications"
+        className={`relative ${
+          pathname === "/notifications"
+            ? activeClass
+            : inactiveClass
+        }`}
+      >
+        <FaBell size={22} />
+      
+        {unreadCount > 0 && (
+          <span
+            className="
+              absolute
+              -top-2
+              -right-2
+              bg-red-500
+              text-white
+              text-[10px]
+              rounded-full
+              min-w-5
+              h-5
+              flex
+              items-center
+              justify-center
+              px-1
+            "
+          >
+            {unreadCount}
+          </span>
+        )}
+      </Link>
 
     </div>
   );
