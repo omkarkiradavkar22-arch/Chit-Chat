@@ -248,4 +248,3 @@ onPendingCountChange?.((prev) => Math.max(0, prev - 1));
 }
 
 export default Tasks;
-export default Tasks;
