@@ -209,43 +209,43 @@ useEffect(() => {
       </Link>
 
       <Link
-  to="/tasks"
-  className={
-    pathname === "/tasks"
-      ? activeClass
-      : normalClass
-  }
->
-  <div className="relative">
-    <FaTasks />
-
-    {taskPendingCount > 0 && (
-      <span
-        className="
-          absolute
-          -top-2
-          -right-2
-          bg-red-500
-          text-white
-          text-[10px]
-          rounded-full
-          min-w-5
-          h-5
-          flex
-          items-center
-          justify-center
-          px-1
-        "
+        to="/tasks"
+        className={
+          pathname === "/tasks"
+            ? activeClass
+            : normalClass
+        }
       >
-        {taskPendingCount > 99
-          ? "99+"
-          : taskPendingCount}
-      </span>
-    )}
-  </div>
-
-  Tasks
-</Link>
+        <div className="relative">
+          <FaTasks />
+      
+          {taskPendingCount > 0 && (
+            <span
+              className="
+                absolute
+                -top-2
+                -right-2
+                bg-red-500
+                text-white
+                text-[10px]
+                rounded-full
+                min-w-5
+                h-5
+                flex
+                items-center
+                justify-center
+                px-1
+              "
+            >
+              {taskPendingCount > 99
+                ? "99+"
+                : taskPendingCount}
+            </span>
+          )}
+        </div>
+      
+        Tasks
+      </Link>
 
       {user && (
         <Link
