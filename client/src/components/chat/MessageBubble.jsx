@@ -1796,7 +1796,6 @@ const handleTouchEnd = () => {
         onPointerDown={(e) => {
           e.stopPropagation();
         }}
-
         onPointerUp={(e) => {
           e.stopPropagation();
         }}
