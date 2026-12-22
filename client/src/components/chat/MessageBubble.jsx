@@ -1794,7 +1794,6 @@ const handleTouchEnd = () => {
     {imageAttachments.length > 1 && (
       <button
         type="button"
-
         onPointerDown={(e) => {
           e.stopPropagation();
         }}
