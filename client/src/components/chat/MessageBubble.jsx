@@ -1733,7 +1733,6 @@ const handleTouchEnd = () => {
         }}
         onClick={(e) => {
           e.stopPropagation();
-
           const previousIndex =
             (
               fullImageIndex -
