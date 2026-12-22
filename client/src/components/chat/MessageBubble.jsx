@@ -1790,7 +1790,7 @@ const handleTouchEnd = () => {
     {/* =============
         RIGHT ARROW
         DESKTOP ONLY
-    ========================= */}
+        ============= */}
     {imageAttachments.length > 1 && (
       <button
         type="button"
