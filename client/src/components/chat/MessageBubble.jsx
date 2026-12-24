@@ -1819,7 +1819,6 @@ const handleTouchEnd = () => {
           rounded-full
           bg-white/10
           hover:bg-white/20
-
           text-white
           items-center justify-center
 
