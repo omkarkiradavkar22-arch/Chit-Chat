@@ -1811,7 +1811,6 @@ const handleTouchEnd = () => {
 
         className="
           hidden md:flex
-
           absolute
           right-5
           top-1/2 -translate-y-1/2
