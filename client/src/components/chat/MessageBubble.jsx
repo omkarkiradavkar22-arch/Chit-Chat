@@ -1640,7 +1640,6 @@ const handleTouchEnd = () => {
       if (startX === null || startY === null) {
         return;
       }
-
       const diffX = e.clientX - startX;
       const diffY = e.clientY - startY;
 
