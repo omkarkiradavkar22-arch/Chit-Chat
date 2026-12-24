@@ -1800,7 +1800,6 @@ const handleTouchEnd = () => {
         }}
         onClick={(e) => {
           e.stopPropagation();
-
           const nextIndex =
             (fullImageIndex + 1) %
             imageAttachments.length;
