@@ -1844,7 +1844,6 @@ const handleTouchEnd = () => {
           text-sm
           px-3 py-1.5
           rounded-full
-
           pointer-events-none
         "
       >
