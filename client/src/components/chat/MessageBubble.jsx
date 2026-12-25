@@ -1854,32 +1854,31 @@ const handleTouchEnd = () => {
   </div>
 )}
       <div
-      onTouchStart={handleTouchStart}
-  onTouchMove={handleTouchMove}
-  onTouchEnd={handleTouchEnd}
-  onContextMenu={(e) => {
-  e.preventDefault();
-  e.stopPropagation();
-
-  if (window.matchMedia("(min-width: 768px)").matches) {
-    setShowMenu(true);
-    setShowEmoji(false);
-  }
-}}
- id={`message-${message._id}`}
-className={`relative min-w-0 max-w-[85%] sm:max-w-[70%] rounded-2xl px-4 py-3 shadow transition-all duration-300 ${
-  isHighlighted
-    ? "ring-2 ring-yellow-400 ring-offset-2 ring-offset-transparent shadow-[0_0_16px_rgba(250,204,21,0.55)]"
-    : isSearchMatch
-    ? "ring-4 ring-yellow-400 ring-offset-2"
-    : ""
-} ${
-  isMine
-    ? "bg-blue-600 text-white"
-    : "bg-white dark:bg-gray-800 text-gray-900 dark:text-white"
-}`}
->
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
+          onContextMenu={(e) => {
+          e.preventDefault();
+          e.stopPropagation();
         
+          if (window.matchMedia("(min-width: 768px)").matches) {
+            setShowMenu(true);
+            setShowEmoji(false);
+          }
+        }}
+         id={`message-${message._id}`}
+        className={`relative min-w-0 max-w-[85%] sm:max-w-[70%] rounded-2xl px-4 py-3 shadow transition-all duration-300 ${
+          isHighlighted
+            ? "ring-2 ring-yellow-400 ring-offset-2 ring-offset-transparent shadow-[0_0_16px_rgba(250,204,21,0.55)]"
+            : isSearchMatch
+            ? "ring-4 ring-yellow-400 ring-offset-2"
+            : ""
+        } ${
+          isMine
+            ? "bg-blue-600 text-white"
+            : "bg-white dark:bg-gray-800 text-gray-900 dark:text-white"
+        }`}
+        >                
 
 {/* Quick Reaction Button - Desktop */}
 {!message.deletedForEveryone &&
