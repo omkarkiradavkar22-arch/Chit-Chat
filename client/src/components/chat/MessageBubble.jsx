@@ -1912,7 +1912,6 @@ const handleTouchEnd = () => {
   bg-gray-700/90
   text-white
   shadow-md
-
   opacity-0
   group-hover:opacity-100
   pointer-events-none
