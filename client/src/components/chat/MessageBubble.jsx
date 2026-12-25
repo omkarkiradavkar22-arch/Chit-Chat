@@ -1908,7 +1908,6 @@ const handleTouchEnd = () => {
   hidden md:flex
   w-8 h-8
   items-center justify-center
-
   rounded-full
   bg-gray-700/90
   text-white
