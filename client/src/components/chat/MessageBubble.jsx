@@ -1916,7 +1916,6 @@ const handleTouchEnd = () => {
   group-hover:opacity-100
   pointer-events-none
   group-hover:pointer-events-auto
-
   hover:bg-gray-600
   hover:scale-110
 
