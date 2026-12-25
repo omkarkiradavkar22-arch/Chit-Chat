@@ -1832,7 +1832,7 @@ const handleTouchEnd = () => {
 
     {/* ==============
         IMAGE COUNTER
-    ========================= */}
+        ============== */}
     {imageAttachments.length > 1 && (
       <div
         className="
