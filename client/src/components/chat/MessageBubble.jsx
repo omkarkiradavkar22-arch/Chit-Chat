@@ -1842,7 +1842,6 @@ const handleTouchEnd = () => {
           bg-black/50
           text-white
           text-sm
-
           px-3 py-1.5
           rounded-full
 
