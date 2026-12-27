@@ -1942,7 +1942,6 @@ const handleTouchEnd = () => {
       px-2 py-1.5
       bg-white
       dark:bg-gray-800
-
       border border-gray-200
       dark:border-gray-700
 
