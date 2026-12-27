@@ -1940,7 +1940,6 @@ const handleTouchEnd = () => {
       -top-14
       flex items-center gap-1
       px-2 py-1.5
-
       bg-white
       dark:bg-gray-800
 
