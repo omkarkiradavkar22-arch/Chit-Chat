@@ -1936,7 +1936,6 @@ const handleTouchEnd = () => {
     className={`
       absolute
       z-[100]
-
       ${isMine ? "right-0" : "left-0"}
       -top-14
       flex items-center gap-1
