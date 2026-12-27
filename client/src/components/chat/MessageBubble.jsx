@@ -1918,7 +1918,6 @@ const handleTouchEnd = () => {
   group-hover:pointer-events-auto
   hover:bg-gray-600
   hover:scale-110
-
   transition-all
   duration-150
   z-50
