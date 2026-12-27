@@ -1939,7 +1939,6 @@ const handleTouchEnd = () => {
 
       ${isMine ? "right-0" : "left-0"}
       -top-14
-
       flex items-center gap-1
 
       px-2 py-1.5
