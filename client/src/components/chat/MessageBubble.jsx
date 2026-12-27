@@ -1880,48 +1880,48 @@ const handleTouchEnd = () => {
         }`}
         >                
 
-{/* Quick Reaction Button - Desktop */}
-{!message.deletedForEveryone &&
-  !message.pending &&
-  canUseMessageActions && (
-  <button
-    type="button"
-    onClick={(e) => {
-      e.stopPropagation();
-      setShowEmoji((prev) => !prev);
-      setShowMenu(false);
-    }}
-    className={`
-  absolute
-  top-1/2 -translate-y-1/2
-
-  ${
-  hasForwardableContent
-    ? isMine
-      ? "-left-20"
-      : "-right-20"
-    : isMine
-    ? "-left-10"
-    : "-right-10"
-}
-
-  hidden md:flex
-  w-8 h-8
-  items-center justify-center
-  rounded-full
-  bg-gray-700/90
-  text-white
-  shadow-md
-  opacity-0
-  group-hover:opacity-100
-  pointer-events-none
-  group-hover:pointer-events-auto
-  hover:bg-gray-600
-  hover:scale-110
-  transition-all
-  duration-150
-  z-50
-`}
+        {/* Quick Reaction Button - Desktop */}
+        {!message.deletedForEveryone &&
+          !message.pending &&
+          canUseMessageActions && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              setShowEmoji((prev) => !prev);
+              setShowMenu(false);
+            }}
+            className={`
+          absolute
+          top-1/2 -translate-y-1/2
+        
+          ${
+          hasForwardableContent
+            ? isMine
+              ? "-left-20"
+              : "-right-20"
+            : isMine
+            ? "-left-10"
+            : "-right-10"
+        }
+        
+          hidden md:flex
+          w-8 h-8
+          items-center justify-center
+          rounded-full
+          bg-gray-700/90
+          text-white
+          shadow-md
+          opacity-0
+          group-hover:opacity-100
+          pointer-events-none
+          group-hover:pointer-events-auto
+          hover:bg-gray-600
+          hover:scale-110
+          transition-all
+          duration-150
+          z-50
+        `}
     title="React"
   >
     <FaSmile size={16} />
