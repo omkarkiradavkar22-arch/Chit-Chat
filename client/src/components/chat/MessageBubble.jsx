@@ -1946,7 +1946,6 @@ const handleTouchEnd = () => {
       dark:border-gray-700
       rounded-full
       shadow-xl
-
       whitespace-nowrap
     `}
   >
