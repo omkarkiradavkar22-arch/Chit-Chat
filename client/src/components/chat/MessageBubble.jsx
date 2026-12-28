@@ -1973,7 +1973,6 @@ const handleTouchEnd = () => {
   type="button"
   onClick={(e) => {
     e.stopPropagation();
-
     setShowMoreEmojis((prev) => !prev);
   }}
   className="
