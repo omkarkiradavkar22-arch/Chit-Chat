@@ -2000,7 +2000,6 @@ const handleTouchEnd = () => {
       mb-14
       left-1/2
       -translate-x-1/2
-
       w-[280px]
       max-h-[220px]
       overflow-y-auto
