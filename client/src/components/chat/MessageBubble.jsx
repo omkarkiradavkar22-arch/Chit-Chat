@@ -1961,7 +1961,6 @@ const handleTouchEnd = () => {
           rounded-full
           hover:bg-gray-100
           dark:hover:bg-gray-700
-
           hover:scale-125
           transition-all
         "
