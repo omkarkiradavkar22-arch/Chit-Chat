@@ -2012,7 +2012,6 @@ const handleTouchEnd = () => {
       border
       border-gray-200
       dark:border-gray-700
-
       rounded-2xl
       shadow-2xl
     "
