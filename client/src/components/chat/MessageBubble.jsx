@@ -2003,7 +2003,6 @@ const handleTouchEnd = () => {
       w-[280px]
       max-h-[220px]
       overflow-y-auto
-
       grid
       grid-cols-6
       gap-1
