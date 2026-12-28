@@ -2006,7 +2006,6 @@ const handleTouchEnd = () => {
       grid
       grid-cols-6
       gap-1
-
       p-3
 
       bg-white
