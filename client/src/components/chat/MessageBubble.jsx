@@ -2007,7 +2007,6 @@ const handleTouchEnd = () => {
       grid-cols-6
       gap-1
       p-3
-
       bg-white
       dark:bg-gray-800
 
